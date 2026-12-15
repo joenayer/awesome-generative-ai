@@ -245,6 +245,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Bifrost](https://github.com/maximhq/bifrost) - An open-source LLM gateway with routing, load balancing, guardrails, and observability for 1000+ models. #opensource
 - [fal](https://fal.ai/) - A developer platform for accessing and deploying image, video, audio, and 3D generation models.
 - [REA (Reverse Engineer Anything)](https://rea.tools/) - Connects coding agents to reverse-engineering tools through MCP to analyze binaries, applications, and runtime behavior. [#opensource](https://github.com/morluto/rea)
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single-binary Rust MCP server (24 tools) for signed-in Chrome browser automation (extension-first + CDP fallback) and non-focus-stealing background desktop GUI control on Linux, Windows, and macOS.
 
 ### Playgrounds
 
